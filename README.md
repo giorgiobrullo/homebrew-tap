@@ -31,6 +31,14 @@ Formulae here build the app locally from the upstream git repo. They are HEAD-on
 |------|--------|--------|---------|
 | DisableCtrlClick | [achendev/DisableCtrlClick](https://github.com/achendev/DisableCtrlClick) | `master` | `brew install --HEAD giorgiobrullo/tap/disablectrlclick` |
 
+#### Pinned releases
+
+| Tool | Source | Version | Install |
+|------|--------|---------|---------|
+| Kleopatra | [giorgiobrullo/homebrew-kleopatra4mac](https://github.com/giorgiobrullo/homebrew-kleopatra4mac) | 26.08.2 | `brew install giorgiobrullo/tap/kleopatra` |
+
+Kleopatra builds a pinned upstream release with macOS patches, so a plain `brew upgrade` picks up new versions once the formula is bumped. The first build compiles the KDE libraries it needs and takes around half an hour.
+
 After install, follow the caveats printed by brew. The `.app` lands in the Cellar and you symlink it into `/Applications` yourself, since formulae cannot place files there directly.
 
 ## Updates
