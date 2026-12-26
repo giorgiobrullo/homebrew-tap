@@ -1,6 +1,6 @@
 cask "cider-together" do
-  version "1.2.0"
-  sha256 "3ded60eb9f50ce8e538ec2577c401be1e1275e3f2e7619ec0a93356d3bcb6ef8"
+  version "1.3.0"
+  sha256 "107ca8972803321e2d1fc9b9fc395b6be617c3b2c7c02f78e48a318c081eb38d"
 
   url "https://github.com/giorgiobrullo/cider-listen-together/releases/download/v#{version}/CiderTogether-#{version}.dmg"
   name "CiderTogether"
